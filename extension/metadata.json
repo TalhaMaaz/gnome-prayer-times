@@ -1,0 +1,8 @@
+{
+  "uuid": "prayer-times@talhamaaz.github.io",
+  "name": "Prayer Times",
+  "description": "Shows your masjid's jamaat times in the top bar and rings a full-screen alarm before each jamaat.",
+  "url": "https://github.com/TalhaMaaz/gnome-prayer-times",
+  "shell-version": ["50"],
+  "settings-schema": "org.gnome.shell.extensions.prayer-times"
+}

@@ -1,0 +1,103 @@
+/* ---- top bar + menu ---- */
+.prayer-times-panel {
+    spacing: 4px;
+}
+.prayer-times-tnum {
+    font-feature-settings: "tnum";
+}
+.prayer-times-row {
+    spacing: 12px;
+    min-width: 220px;
+}
+.prayer-times-row-next {
+    font-weight: bold;
+}
+.prayer-times-row-off {
+    icon-size: 14px;
+}
+
+/* ---- full-screen alarm ---- */
+.prayer-times-overlay {
+    background-color: #ffffff;
+}
+.prayer-times-overlay-box {
+    spacing: 14px;
+    padding: 48px 64px;
+}
+.prayer-times-overlay-tag {
+    font-size: 15px;
+    font-weight: bold;
+    color: #000000;
+    border: 2px solid #000000;
+    border-radius: 999px;
+    padding: 4px 16px;
+}
+.prayer-times-overlay-name {
+    font-size: 112px;
+    font-weight: 800;
+    color: #000000;
+}
+.prayer-times-overlay-status {
+    font-size: 40px;
+    font-weight: 700;
+    color: #000000;
+}
+.prayer-times-overlay-time {
+    font-size: 28px;
+    color: #000000;
+}
+.prayer-times-overlay-divider {
+    width: 96px;
+    height: 3px;
+    margin: 28px 0 32px 0;
+    border-radius: 2px;
+    background-color: #000000;
+}
+.prayer-times-overlay-buttons {
+    spacing: 28px;
+}
+.prayer-times-overlay-action {
+    spacing: 14px;
+    width: 260px;
+}
+.prayer-times-overlay-button {
+    padding: 18px 32px;
+    font-size: 22px;
+    font-weight: bold;
+    border-radius: 16px;
+    border: 3px solid #000000;
+    background-color: #000000;
+    color: #ffffff;
+}
+.prayer-times-overlay-button:hover,
+.prayer-times-overlay-button:focus {
+    background-color: #2b2b2b;
+    border-color: #2b2b2b;
+}
+.prayer-times-overlay-snooze {
+    background-color: #ffffff;
+    color: #000000;
+}
+.prayer-times-overlay-snooze:hover,
+.prayer-times-overlay-snooze:focus {
+    background-color: #ececec;
+    border-color: #000000;
+}
+.prayer-times-overlay-keys {
+    spacing: 8px;
+}
+.prayer-times-overlay-key {
+    font-size: 15px;
+    font-weight: bold;
+    color: #000000;
+    background-color: #f2f2f2;
+    border: 2px solid #000000;
+    border-bottom-width: 4px;
+    border-radius: 8px;
+    padding: 4px 12px;
+}
+.prayer-times-overlay-plus {
+    font-size: 15px;
+    font-weight: bold;
+    color: #000000;
+}

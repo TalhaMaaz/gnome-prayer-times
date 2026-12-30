@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.prayer-times" path="/org/gnome/shell/extensions/prayer-times/">
+    <key name="fajr" type="s"><default>''</default><summary>Fajr jamaat time (HH:MM, 24h; empty = off)</summary></key>
+    <key name="dhuhr" type="s"><default>''</default><summary>Dhuhr jamaat time</summary></key>
+    <key name="asr" type="s"><default>''</default><summary>Asr jamaat time</summary></key>
+    <key name="maghrib" type="s"><default>''</default><summary>Maghrib jamaat time</summary></key>
+    <key name="isha" type="s"><default>''</default><summary>Isha jamaat time</summary></key>
+    <key name="jummah" type="s"><default>''</default><summary>Jummah jamaat time (replaces Dhuhr on Fridays)</summary></key>
+    <key name="alert-offsets" type="ai"><default>[15]</default><summary>Minutes before jamaat to ring (first value is used)</summary></key>
+    <key name="snooze-minutes" type="i"><default>2</default><summary>Snooze length in minutes</summary></key>
+    <key name="test-alarm" type="i"><default>0</default><summary>Bumped by prefs to trigger a test alarm</summary></key>
+    <key name="skipped" type="as"><default>[]</default><summary>Prayers whose alarm is turned off (date|key)</summary></key>
+    <key name="fired" type="as"><default>[]</default><summary>Internal: alarms that already rang (date|prayer|minutes)</summary></key>
+    <key name="alarm-volume" type="i"><default>60</default><summary>Speaker volume (%) while the alarm rings</summary></key>
+    <key name="sound-file" type="s"><default>'/usr/share/sounds/freedesktop/stereo/alarm-clock-elapsed.oga'</default><summary>Alarm sound file</summary></key>
+  </schema>
+</schemalist>
